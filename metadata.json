@@ -1,0 +1,6 @@
+{
+  "name": "REXTECH.BLOGGING",
+  "description": "A next-generation technology laboratory and editorial magazine covering AI, robotics, orbital spaceflight, systems programming, and interactive worlds.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
